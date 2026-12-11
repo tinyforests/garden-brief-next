@@ -129,7 +129,7 @@ export default function Page() {
       if (!res.ok) throw new Error("Network error");
       alert("Thanks! Your Garden Brief has been submitted.");
     } catch {
-      alert("Submission failed. Please try again or email us at hello@gardenerandson.com.au.");
+      alert("Submission failed. Please try again or email us at hello@gardenerandson.com.");
     } finally {
       setSending(false);
     }
